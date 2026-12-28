@@ -218,7 +218,7 @@ build_reference ─▶ extract ─▶ load_raw ─▶ dbt_seed ─▶ dbt_snapsh
 ## Related work
 
 - [amazon-ads-reporting-pipelines](https://github.com/Jyoti-op/amazon-ads-reporting-pipelines): the original production pipelines this project rebuilds.
-- [amazon-ads-ai-agent-platform](https://github.com/Jyoti-op/amazon-ads-ai-agent-platform): AI agent platform (MCP, 67 tools) on top of an S3 data lake.
+- [amazon-ads-ai-agent-platform](https://github.com/Jyoti-op/amazon-ads-ai-agent-platform): AI agent platform (MCP, 99 tools) on top of an S3 data lake.
 
 ---
 
