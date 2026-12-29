@@ -8,7 +8,7 @@
 
 ## Why this project
 
-The original pipeline served **100+ Amazon seller accounts across 8 marketplaces** with plain Python scripts:
+The original pipeline served **50+ Amazon sellers across 5-6 marketplaces** with plain Python scripts:
 
 | Original scripts | Problem |
 |---|---|
@@ -224,4 +224,4 @@ build_reference ─▶ extract ─▶ load_raw ─▶ dbt_seed ─▶ dbt_snapsh
 
 ## Author
 
-Jyoti G, data engineer. Built and ran the original production pipelines for 100+ Amazon seller accounts; this project rebuilds them on a modern data stack.
+Jyoti G, data engineer. Built and ran the original production pipelines for 50+ Amazon sellers; this project rebuilds them on a modern data stack.
